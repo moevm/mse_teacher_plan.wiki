@@ -4,7 +4,7 @@
 Для Linux: в режиме суперпользователя `apt-get install python`​<br>
 В некоторых дистрибутивах Linux в репозиториях лежит старая версия Python 3, не поддерживающая новые синтаксические конструкции. Может потребоваться собрать Python из исходников ([инструкция](https://docs.python.org/3/using/unix.html))<br>
 Если уже установлена другая версия интерпретатора, здесь и далее нужно заменить python на python3 (или на другое название, используемое в системе)<br>
-2. Скачать mongoDB Server <br>
+2. Скачать mongoDB Server >=3.2 <br>
 [Для Windows](https://www.mongodb.com/download-center/community) <br>
 [Для Linux](https://docs.mongodb.com/manual/administration/install-on-linux)
 3. Загрузить проект <br>
